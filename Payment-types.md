@@ -1,4 +1,5 @@
-| Action (PaymentReasonType — dpopov)  |  PaymentType — Evgeniy | fromBalance  | toBalance  |
+## Типы платежных действий
+| PaymentReasonType — dpopov |  PaymentType — Evgeniy | fromBalance  | toBalance  |
 |---|---|---|---|---|
 | JOB | REGULAR_JOB  | COMPANY | DRIVER  |
 | - | CASH_JOB  |  DRIVER | COMPANY  |
